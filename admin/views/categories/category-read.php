@@ -1,5 +1,5 @@
 <?php
-include_once "../header.php";
+include_once __DIR__. "/../../header.php";
 //session_start();
 ?>
 
@@ -113,5 +113,5 @@ include_once "../header.php";
   <!-- /.content-wrapper -->
 
 <?php
-include_once "../footer.php"
+include_once __DIR__. "/../../footer.php";
 ?>

@@ -24,7 +24,7 @@ function uploadImage($dir)
         }
 
 
-        if ($_FILES["fileToUpload"]["size"] > 50000) {
+        if ($_FILES["fileToUpload"]["size"] > 500000) {
             return 'error-image-size';
         }
 

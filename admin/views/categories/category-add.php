@@ -37,7 +37,8 @@ include_once __DIR__. "/../../header.php";
                   <div class="col-md-12">
                       <div class="card card-defualt">
                           <!-- form start -->
-                          <form action="category-controllers.php?action=add" method="post"
+                          <form action="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=add"
+                                method="post"
                                 enctype="multipart/form-data">
                               <div class="card-body">
                                   <div class="row">

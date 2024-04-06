@@ -60,6 +60,7 @@ global $category;
                                                 if($rows):
                                                     foreach ($rows as $row):
                                                         ?>
+                                                        <option value="null"> دسته بندی اصلی </option>
                                                         <option value="<?= $row['category_id']?>" <?= $row['category_id'] == $category['parent_id'] ? 'selected' : ''?> ><?= $row['title'] ?></option>
                                                     <?php
                                                     endforeach;

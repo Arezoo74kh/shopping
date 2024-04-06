@@ -17,13 +17,15 @@
                         </a>
                         <ul class="nav nav-treeview">
                             <li class="nav-item">
-                                <a href="product-codes.php?action=displayAdd" class="nav-link">
+                                <a href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=add"
+                                   class="nav-link">
                                     <i class="fa fa-plus nav-icon"></i>
                                     <p>افزودن محصول</p>
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="product-codes.php?action=all" class="nav-link">
+                                <a href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=all"
+                                   class="nav-link">
                                     <i class="fa fa-list nav-icon"></i>
                                     <p>لیست محصولات</p>
                                 </a>

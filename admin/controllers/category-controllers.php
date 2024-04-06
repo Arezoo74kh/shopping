@@ -41,8 +41,7 @@ if ($action == 'all') {
 
 if ($action=='edit') {
     if ($_SERVER["REQUEST_METHOD"] == "POST") {
-            if(isset($_FILES['fileToUpload']['name'])){
-
+            if($_FILES['fileToUpload']['name'] != ''){
                 $image = uploadImage('categories');
                 $e = false;
                 $e = validateImg($image);
@@ -57,7 +56,6 @@ if ($action=='edit') {
                 $path = $category['image'];
                 unlink( "../" . $path);
             }
-
             $category = updateCategory($_GET['id'] , $_POST);
             header("location:category-controllers.php?action=all");
             exit;

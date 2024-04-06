@@ -53,13 +53,12 @@ function addCategory($data = [])
      $sql = "UPDATE `categories` SET `title`=? ,`status`=? ,`parent_id`=?";
      if($data['image'] != ''){
          $sql .=",image= '{$data['image']}'" ;
-
      }
      $sql .= " WHERE `category_id` =?";
      $result = $connect->prepare($sql);
      $result->bindValue(1, (string) $data['title']);
      $result->bindValue(2, (int) $data['status']);
-     $result->bindValue(3, (int) $data['parent_id']);
+     $result->bindValue(3, $data['parent_id']);
      $result->bindValue(4, (int) $id);
      if(!$result->execute()) return false;
 
