@@ -37,3 +37,13 @@ function getProductsByCategory($id)
     $stmt->execute();
     return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }
+
+function getProductBySearch($key)
+{
+    global $connect;
+    $sql =  "SELECT * FROM `products` WHERE title LIKE ?";
+    $stmt = $connect->prepare($sql);
+    $stmt->bindValue(1, '%'.$key.'%');
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}

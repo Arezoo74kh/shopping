@@ -6,16 +6,13 @@
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/controllers/category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/category-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/controllers/product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/product-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/products/5a09eb1e975b1ca1bdad5200f15aa22a.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/products/d248a1e5219ce27c97bd423b3c2aefbe.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/models/category-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/category-model.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/models/product-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/product-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/views/categories/category-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-read.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/categories/category-update.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-update.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/categories/category-search.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-search.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/products/product-update.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-update.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/products/product-search.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-search.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/models/home-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/home-model.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -83,7 +80,7 @@
       <workItem from="1711748833909" duration="2121000" />
       <workItem from="1712060735218" duration="50884000" />
       <workItem from="1712484756914" duration="6447000" />
-      <workItem from="1712492378964" duration="6111000" />
+      <workItem from="1712492378964" duration="10803000" />
     </task>
     <servers />
   </component>

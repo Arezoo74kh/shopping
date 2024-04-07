@@ -33,8 +33,8 @@ include_once __DIR__. "/../../header.php";
                             <h3 class="card-title">لیست دسته بندی ها</h3>
 
                             <div class="card-tools">
-                                <div class="input-group input-group-sm" style="width: 150px;">
-                                    <form action="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=search" method="post" style="display: flex">
+                                <div class="input-group input-group-sm" style="width: 500px;">
+                                    <form action="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=search" method="post" style="display: flex; width: 500px">
                                         <input type="text" name="key" class="form-control float-right" placeholder="جستجو">
                                         <div class="input-group-append">
                                             <button type="submit" class="btn btn-default"><i class="fa fa-search"></i></button>

@@ -14,8 +14,9 @@ include_once __DIR__ . "/shop/app/utilities/helpers.php"
 <body>
 <header id="header-main" class="col-12">
     <div id="header-r" class="col-4">
-        <form id="form-search">
-            <input type="search" name="search" placeholder="محصول خود را جستجو نمایید...">
+        <form id="form-search" action="<?= BASE_URL ?>shop/app/controllers/product-search-controllers.php?action=search"
+              method="post" style="display: flex">
+            <input type="search" name="key" placeholder="محصول خود را جستجو نمایید...">
             <button type="submit" aria-label="جستجو" title="جستجو">
                 <i class="fas fa-search"></i>
             </button>
