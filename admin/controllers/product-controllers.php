@@ -47,7 +47,7 @@ if ($action=='edit') {
             $e = validateImg($image);
 
             if ($e) {
-                $rows = $_SESSION['category_id'];
+                $rows = $_SESSION['product_id'];
                 return include "../views/products/product-update.php";
             }
             $_POST['image'] = $image;
@@ -81,6 +81,11 @@ if ($action=='delete') {
     include "../views/products/product-read.php";
 }
 
+if ($action == 'search') {
+    $key = $_POST['key'];
+    $searchResult = getProductBySearch($key);
+    include "../views/products/product-search.php";
+}
 
 
 die('مسیر پیدا نشد...');

@@ -55,12 +55,12 @@ global $category;
                                         <div class="form-group">
                                             <label> دسته بندی اصلی</label>
                                             <select class="form-control" name="parent_id">
+                                                <option value="0"> دسته بندی اصلی </option>
                                                 <?php
                                                 global $rows;
                                                 if($rows):
                                                     foreach ($rows as $row):
                                                         ?>
-                                                        <option value="null"> دسته بندی اصلی </option>
                                                         <option value="<?= $row['category_id']?>" <?= $row['category_id'] == $category['parent_id'] ? 'selected' : ''?> ><?= $row['title'] ?></option>
                                                     <?php
                                                     endforeach;

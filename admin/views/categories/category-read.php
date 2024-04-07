@@ -1,6 +1,5 @@
 <?php
 include_once __DIR__. "/../../header.php";
-//session_start();
 ?>
 
 <!-- Content Wrapper. Contains page content -->
@@ -35,11 +34,12 @@ include_once __DIR__. "/../../header.php";
 
                             <div class="card-tools">
                                 <div class="input-group input-group-sm" style="width: 150px;">
-                                    <input type="text" name="table_search" class="form-control float-right" placeholder="جستجو">
-
+                                    <form action="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=search" method="post" style="display: flex">
+                                    <input type="text" name="key" class="form-control float-right" placeholder="جستجو">
                                     <div class="input-group-append">
                                         <button type="submit" class="btn btn-default"><i class="fa fa-search"></i></button>
                                     </div>
+                                    </form>
                                 </div>
                             </div>
                         </div>
@@ -84,7 +84,6 @@ include_once __DIR__. "/../../header.php";
                                           <td> دسته بندی ای تعریف نشده است.</td>
                                   </tr>
                               <?php
-//                                  unset($_SESSION["categories"]);
                               endif;
                               ?>
                               </tbody>
@@ -93,15 +92,15 @@ include_once __DIR__. "/../../header.php";
                       <!-- /.card-body -->
                   </div>
                   <!-- /.card -->
-                  <div class="d-flex justify-content-center">
-                      <ul class="pagination mt-3">
-                          <li class="page-item"><a class="page-link" href="#">«</a></li>
-                          <li class="page-item"><a class="page-link" href="#">۱</a></li>
-                          <li class="page-item"><a class="page-link" href="#">۲</a></li>
-                          <li class="page-item"><a class="page-link" href="#">۳</a></li>
-                          <li class="page-item"><a class="page-link" href="#">»</a></li>
-                      </ul>
-                  </div>
+<!--                  <div class="d-flex justify-content-center">-->
+<!--                      <ul class="pagination mt-3">-->
+<!--                          <li class="page-item"><a class="page-link" href="#">«</a></li>-->
+<!--                          <li class="page-item"><a class="page-link" href="#">۱</a></li>-->
+<!--                          <li class="page-item"><a class="page-link" href="#">۲</a></li>-->
+<!--                          <li class="page-item"><a class="page-link" href="#">۳</a></li>-->
+<!--                          <li class="page-item"><a class="page-link" href="#">»</a></li>-->
+<!--                      </ul>-->
+<!--                  </div>-->
               </div>
           </div>
         <!-- /.row -->

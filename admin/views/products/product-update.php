@@ -12,7 +12,7 @@ global $product;
                 <div class="col-12">
                     <h1 class="m-0 text-dark">
                         <a class="nav-link drawer" data-widget="pushmenu" href="#"><i class="fa fa-bars"></i></a>
-                        دسته بندی ها / ویرایش
+                        محصولات / ویرایش
                         <a class="btn btn-primary float-left text-white py-2 px-4"
                         href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=all">بازگشت به صفحه محصولات</a>
                     </h1>

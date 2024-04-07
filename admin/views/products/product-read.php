@@ -12,7 +12,7 @@ include_once __DIR__. "/../../header.php";
                 <div class="col-12">
                     <h1 class="m-0 text-dark">
                         <a class="nav-link drawer" data-widget="pushmenu" href="#"><i class="fa fa-bars"></i></a>
-                        دسته بندی ها
+                        محصولات
                         <a class="btn btn-primary float-left text-white py-2 px-4"
                            href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=add">افزودن محصول جدید</a>
                     </h1>
@@ -33,11 +33,12 @@ include_once __DIR__. "/../../header.php";
 
                             <div class="card-tools">
                                 <div class="input-group input-group-sm" style="width: 150px;">
-                                    <input type="text" name="table_search" class="form-control float-right" placeholder="جستجو">
-
-                                    <div class="input-group-append">
-                                        <button type="submit" class="btn btn-default"><i class="fa fa-search"></i></button>
-                                    </div>
+                                    <form action="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=search" method="post" style="display: flex">
+                                        <input type="text" name="key" class="form-control float-right" placeholder="جستجو">
+                                        <div class="input-group-append">
+                                            <button type="submit" class="btn btn-default"><i class="fa fa-search"></i></button>
+                                        </div>
+                                    </form>
                                 </div>
                             </div>
                         </div>
@@ -72,14 +73,15 @@ include_once __DIR__. "/../../header.php";
                                         <td><?= $row["updated_at"] ?></td>
 
                                         <td>
-                                            <a href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=edit&id=<?= $row['category_id'] ?>" class="btn btn-default btn-icons"><i class="fa fa-edit"></i></a>
+                                            <a href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=edit&id=<?= $row['product_id'] ?>" class="btn btn-default
+                                            btn-icons"><i class="fa fa-edit"></i></a>
                                             <a onClick="javascript: return confirm('آیا مطمئن هستید؟')" href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=delete&id=<?= $row['category_id'] ?>" class="btn btn-default btn-icons"><i class="fa fa-trash"></i></a>
                                         </td>
 
                                     <?php
                                     endforeach;
                                 else:?>
-                                    <td> دسته بندی ای تعریف نشده است.</td>
+                                    <td> محصولی تعریف نشده است.</td>
                                     </tr>
                                 <?php
 //                                  unset($_SESSION["categories"]);
@@ -91,15 +93,15 @@ include_once __DIR__. "/../../header.php";
                         <!-- /.card-body -->
                     </div>
                     <!-- /.card -->
-                    <div class="d-flex justify-content-center">
-                        <ul class="pagination mt-3">
-                            <li class="page-item"><a class="page-link" href="#">«</a></li>
-                            <li class="page-item"><a class="page-link" href="#">۱</a></li>
-                            <li class="page-item"><a class="page-link" href="#">۲</a></li>
-                            <li class="page-item"><a class="page-link" href="#">۳</a></li>
-                            <li class="page-item"><a class="page-link" href="#">»</a></li>
-                        </ul>
-                    </div>
+<!--                    <div class="d-flex justify-content-center">-->
+<!--                        <ul class="pagination mt-3">-->
+<!--                            <li class="page-item"><a class="page-link" href="#">«</a></li>-->
+<!--                            <li class="page-item"><a class="page-link" href="#">۱</a></li>-->
+<!--                            <li class="page-item"><a class="page-link" href="#">۲</a></li>-->
+<!--                            <li class="page-item"><a class="page-link" href="#">۳</a></li>-->
+<!--                            <li class="page-item"><a class="page-link" href="#">»</a></li>-->
+<!--                        </ul>-->
+<!--                    </div>-->
                 </div>
             </div>
             <!-- /.row -->

@@ -5,19 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/controllers/category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/category-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/categories/26836cd1152c22c7ff8b2f90f543da15.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/categories/bc38a1858e5dace445af135a2d122b68.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/js/pages/dashboard.js" beforeDir="false" afterPath="$PROJECT_DIR$/admin/dist/js/pages/dashboard.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/dist/js/plugins/chartjs2/docs/gitbook/gitbook.js" beforeDir="false" afterPath="$PROJECT_DIR$/admin/dist/js/plugins/chartjs2/docs/gitbook/gitbook.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/controllers/product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/product-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/products/5a09eb1e975b1ca1bdad5200f15aa22a.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/dist/img/uploads/products/d248a1e5219ce27c97bd423b3c2aefbe.webp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/models/category-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/category-model.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/package.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/plugins/chart.js/docs/gitbook/gitbook.js" beforeDir="false" afterPath="$PROJECT_DIR$/admin/plugins/chart.js/docs/gitbook/gitbook.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/sidebar.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/utilities/helpers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/utilities/helpers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/categories/category-add.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-add.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/models/product-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/product-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/views/categories/category-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-read.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/views/categories/category-update.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-update.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/products/product-update.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-update.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/models/home-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/home-model.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,20 +38,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/xampp/htdocs/shopping11",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/shopping11&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\xampp\htdocs\shopping\shop\app\views\register" />
@@ -82,7 +81,9 @@
       <workItem from="1711616073655" duration="5360000" />
       <workItem from="1711746748151" duration="1534000" />
       <workItem from="1711748833909" duration="2121000" />
-      <workItem from="1712060735218" duration="50645000" />
+      <workItem from="1712060735218" duration="50884000" />
+      <workItem from="1712484756914" duration="6447000" />
+      <workItem from="1712492378964" duration="6111000" />
     </task>
     <servers />
   </component>

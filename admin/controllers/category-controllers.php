@@ -56,6 +56,7 @@ if ($action=='edit') {
                 $path = $category['image'];
                 unlink( "../" . $path);
             }
+            $_POST['parent_id'] = $_POST['parent_id'] != 0 ? $_POST['parent_id'] : NULL;
             $category = updateCategory($_GET['id'] , $_POST);
             header("location:category-controllers.php?action=all");
             exit;
@@ -80,7 +81,11 @@ if ($action=='delete') {
     include "../views/categories/category-read.php";
 }
 
-
+if ($action == 'search') {
+    $key = $_POST['key'];
+    $searchResult = getCategoryBySearch($key);
+    include "../views/categories/category-search.php";
+}
 
 die('مسیر پیدا نشد...');
 

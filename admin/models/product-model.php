@@ -20,7 +20,7 @@ function getParentProducts()
 function getProductById($id)
 {
     global $connect;
-    $sql = " SELECT * FROM `products` WHERE category_id =?";
+    $sql = " SELECT * FROM `products` WHERE product_id =?";
     $stmt = $connect->prepare($sql);
     $stmt->bindValue(1, $id);
     $stmt->execute();
@@ -65,4 +65,14 @@ function updateProduct($id , $data = []){
     if(!$result->execute()) return false;
 
     return true;
+}
+
+function getProductBySearch($key)
+{
+    global $connect;
+    $sql =  "SELECT p.*,c.title AS cname FROM `products` AS p JOIN `categories` AS c ON p.category_id = c.category_id WHERE p.title LIKE ?";
+    $stmt = $connect->prepare($sql);
+    $stmt->bindValue(1, '%'.$key.'%');
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }

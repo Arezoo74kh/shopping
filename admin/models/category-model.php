@@ -13,7 +13,7 @@ function getCategories()
 function getParentCategories()
 {
     global $connect;
-    $sql = " SELECT `title` , `category_id`  FROM `categories` WHERE `parent_id` IS NULL";
+    $sql = " SELECT `title` , `category_id`  FROM `categories` WHERE `parent_id` IS NULL ";
     $sql = $connect->query($sql);
     return $sql->fetchAll(PDO::FETCH_ASSOC);
 }
@@ -58,9 +58,22 @@ function addCategory($data = [])
      $result = $connect->prepare($sql);
      $result->bindValue(1, (string) $data['title']);
      $result->bindValue(2, (int) $data['status']);
+     if( $data['parent_id'] == null){
+         $result->bindValue(3, NULL);
+     }
      $result->bindValue(3, $data['parent_id']);
      $result->bindValue(4, (int) $id);
      if(!$result->execute()) return false;
 
      return true;
  }
+
+function getCategoryBySearch($key)
+{
+    global $connect;
+    $sql =  "SELECT c.*,cp.title AS cname FROM `categories` AS c LEFT JOIN `categories` AS cp ON c.parent_id = cp.category_id WHERE c.title LIKE ?";
+    $stmt = $connect->prepare($sql);
+    $stmt->bindValue(1, '%'.$key.'%');
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}

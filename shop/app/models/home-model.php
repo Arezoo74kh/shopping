@@ -5,7 +5,7 @@ include __DIR__ . "/../../../tools/connection.php";
 function getParentCategories()
 {
     global $connect;
-    $sql = " SELECT `title` , `category_id` , `image`  FROM `categories` WHERE `parent_id` IS NULL OR `parent_id` = 0 AND `status` = 1";
+    $sql = " SELECT `title` , `category_id` , `image`  FROM `categories` WHERE `parent_id` IS NULL AND `status` = 1";
     $sql = $connect->query($sql);
     return $sql->fetchAll(PDO::FETCH_ASSOC);
 }
