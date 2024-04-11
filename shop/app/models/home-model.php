@@ -1,6 +1,6 @@
 <?php
 
-include __DIR__ . "/../../../tools/connection.php";
+include_once __DIR__ . "/../../../tools/connection.php";
 
 function getParentCategories()
 {

@@ -6,14 +6,18 @@
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/sidebar.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/views/categories/category-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-read.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/categories/category-search.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/categories/category-search.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/products/product-search.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-search.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/home-category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/home-category-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/models/home-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/home-model.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/utilities/helpers.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/views/category/select-by-category.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/category/select-by-category.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/views/login/login.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/login/login.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/views/products/product-search.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/products/product-search.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/views/register/register.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/register/register.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/public/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/shop/public/css/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,7 +44,7 @@
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/shopping11&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/Project&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -80,7 +84,10 @@
       <workItem from="1711748833909" duration="2121000" />
       <workItem from="1712060735218" duration="50884000" />
       <workItem from="1712484756914" duration="6447000" />
-      <workItem from="1712492378964" duration="10803000" />
+      <workItem from="1712492378964" duration="10876000" />
+      <workItem from="1712561741887" duration="7540000" />
+      <workItem from="1712761010132" duration="11250000" />
+      <workItem from="1712852096193" duration="10764000" />
     </task>
     <servers />
   </component>

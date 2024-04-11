@@ -7,6 +7,13 @@
             <!-- Sidebar Menu -->
             <nav class="mt-2">
                 <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                    <li class="nav-item has-treeview" style="text-align: center">
+                        <a href="<?= BASE_URL ?>index.php" class="nav-link active">
+                            <p>
+                                صفحه اصلی
+                            </p>
+                        </a>
+                    </li>
                     <li class="nav-item has-treeview">
                         <a href="#" class="nav-link active">
                             <i class="nav-icon fa fa-image"></i>

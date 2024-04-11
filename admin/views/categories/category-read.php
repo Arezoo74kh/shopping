@@ -13,9 +13,7 @@ include_once __DIR__. "/../../header.php";
                         <a class="nav-link drawer" data-widget="pushmenu" href="#"><i class="fa fa-bars"></i></a>
                         دسته بندی ها
                         <a class="btn btn-primary float-left text-white py-2 px-4"
-                           href="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=add">افزودن دسته
-                            بندی
-                            جدید</a>
+                           href="<?= BASE_URL ?>admin/controllers/category-controllers.php?action=add">افزودن دسته بندی جدید</a>
                     </h1>
                 </div><!-- /.col -->
             </div><!-- /.row -->

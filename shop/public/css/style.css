@@ -777,6 +777,13 @@ footer {
     font-size: 12px;
     margin: 10px 0 10px 0;
 }
+.form-title a{
+    text-align: center;
+    color: #5e5d5d;
+    text-decoration: #545454;
+    font-size: 18px;
+    margin: 10px 0 20px 0;
+}
 input[type=text]{
     width: 100%;
     border-radius: 5px;
@@ -788,7 +795,7 @@ input[type=text]:focus {
     border: solid 1px black;
 }
 .form-contents button {
-    margin-top: 40px;
+    margin-top: 30px;
     padding: 8px;
     background-color: #545454;
     border-radius: 5px;

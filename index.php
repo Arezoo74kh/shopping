@@ -1,7 +1,7 @@
 <?php
+include_once __DIR__ . "/shop/app/utilities/helpers.php";
 include_once __DIR__ . "/shop/app/controllers/home-category-controllers.php";
 include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
-include_once __DIR__ . "/shop/app/utilities/helpers.php"
 ?>
 
 <!DOCTYPE html>
@@ -27,7 +27,7 @@ include_once __DIR__ . "/shop/app/utilities/helpers.php"
     </div>
     <div id="header-l" class="col-4">
         <div id="icon-user">
-            <a href="shop/app/views/login/login.php"> <i class="fa-regular fa-user"></i></a>
+            <a href="<?= BASE_URL ?>shop/app/controllers/login-controllers.php"> <i class="fa-regular fa-user"></i></a>
         </div>
         <div id="icon-basket">
             <a href=""><i class="fa fa-basket-shopping"></i></a>
