@@ -1,6 +1,8 @@
 <?php
-include "../models/product-model.php";
-include "../utilities/helpers.php";
+include_once "../../utilities/helpers.php";
+include_once "../models/product-model.php";
+include_once "../utilities/upload-image.php";
+
 
 $action = $_GET['action'];
 

@@ -1,12 +1,11 @@
 <?php
-if(isset($_SERVER['HTTP_REFERER'])) {
-    session_start();
-} else {
-    if(!isset($_SESSION['loggedUser']) || $_SESSION['loggedUser'] !== true){
-        header('Location: ../../controllers/login-controllers.php');
-        exit;}
+
+session_start();
+if(!isset($_SESSION['loggedUser']) || $_SESSION['loggedUser'] !== true){
+    header('Location: ../../controllers/login-controllers.php');
+    exit;
 }
-include_once __DIR__ . "/../../utilities/helpers.php";
+include_once __DIR__ . "/../../../../utilities/helpers.php";
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,7 +18,7 @@ include_once __DIR__ . "/../../utilities/helpers.php";
 <div class="container-form" >
     <form action="" method="post">
         <div class="form-contents">
-            <a href="<?= BASE_URL ?>index.php"><i class="fa-solid fa-house"> صفحه اصلی</i></a>
+            <a href="<?= BASE_URL ?>shop/app/controllers/logout-controllers.php"><i class="fa-solid fa-house"> صفحه اصلی</i></a>
             <div class="form-logo">
                 <img src="<?= BASE_URL ?>shop/public/images/logo.webp" alt="">
             </div>

@@ -1,6 +1,4 @@
-<?php
-include_once "utilities/helpers.php"
-?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>

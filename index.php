@@ -1,5 +1,5 @@
 <?php
-include_once __DIR__ . "/shop/app/utilities/helpers.php";
+include_once __DIR__ . "/utilities/helpers.php";
 include_once __DIR__ . "/shop/app/controllers/home-category-controllers.php";
 include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
 ?>
