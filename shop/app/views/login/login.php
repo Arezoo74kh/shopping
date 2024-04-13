@@ -28,7 +28,7 @@
                     <div class="form-title"> لطفا پسورد خود را وارد کنید</div>
                     <input type="text" name="password">
                     <div class="form-title" style="margin-top: 20px"><a href="<?= BASE_URL ?>shop/app/controllers/register-controllers.php">ثبت نام</a></div>
-                    <button>ورود</button>
+                    <button name="login">ورود</button>
                 </div>
             </form>
     </div>

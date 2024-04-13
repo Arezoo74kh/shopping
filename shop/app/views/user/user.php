@@ -1,6 +1,12 @@
 <?php
+if(isset($_SERVER['HTTP_REFERER'])) {
+    session_start();
+} else {
+    if(!isset($_SESSION['loggedUser']) || $_SESSION['loggedUser'] !== true){
+        header('Location: ../../controllers/login-controllers.php');
+        exit;}
+}
 include_once __DIR__ . "/../../utilities/helpers.php";
-session_start();
 ?>
 <!DOCTYPE html>
 <html lang="en">

@@ -1,5 +1,12 @@
 <?php
-include_once "header.php"
+if(isset($_SERVER['HTTP_REFERER'])) {
+    session_start();
+} else {
+    if(!isset($_SESSION['loggedAdmin']) || $_SESSION['loggedAdmin'] !== true){
+        header('Location: ../shop/app/controllers/login-controllers.php');
+        exit;}
+}
+include_once "header.php";
 ?>
 
   <!-- Content Wrapper. Contains page content -->
@@ -13,6 +20,9 @@ include_once "header.php"
                 <a class="nav-link drawer" data-widget="pushmenu" href="#"><i class="fa fa-bars"></i></a>
                 داشبورد</h1>
           </div><!-- /.col -->
+            <h1 class="m-0 text-dark">
+                <a class="nav-link drawer" data-widget="pushmenu" href="#"><i class="fa fa-bars"></i></a>
+                <?= $_SESSION['username'] ?> عزیز خوش آمدید </h1>
         </div><!-- /.row -->
       </div><!-- /.container-fluid -->
     </div>

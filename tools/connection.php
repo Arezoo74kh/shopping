@@ -1,5 +1,4 @@
 <?php
-
 session_start();
 try{
     $connect=new PDO("mysql:host=localhost;dbname=db_store","root","");

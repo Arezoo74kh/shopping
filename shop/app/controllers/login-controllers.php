@@ -16,10 +16,12 @@ if ($action == 'login') {
                 $e = "کاربری با این مشخصات وجود ندارد";
                 return include_once "../views/login/login.php";
             }elseif($redirect['role'] == 2){
+                $_SESSION['loggedUser'] = true;
                 $_SESSION['username']=$redirect["username"];
                 header("location:../views/user/user.php");
                 exit();
             }elseif($redirect['role'] == 1){
+                $_SESSION['loggedAdmin'] = true;
                 $_SESSION['username']=$redirect["username"];
                 header("location:../../../admin/index.php");
                 exit();
