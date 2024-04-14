@@ -10,19 +10,11 @@
       <change beforePath="$PROJECT_DIR$/admin/controllers/product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/product-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/header.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/header.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/models/auth.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/models/user-model.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/sidebar.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/utilities/helpers.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/users/users-add.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/users/users.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/controllers/login-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/login-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/controllers/product-search-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/product-search-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/products-by-category-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/controllers/register-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/register-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/utilities/helpers.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/views/user/user.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/user/user.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/models/product-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/product-model.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/utilities/upload-image.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dist/img/uploads/categories/771d1ce2afb249340cadedb6deb13d66.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/utilities/helpers.php" beforeDir="false" afterPath="$PROJECT_DIR$/utilities/helpers.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -44,20 +36,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "C:/xampp/htdocs/shopping",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/shopping&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\xampp\htdocs\shopping\shop\app\views\register" />
@@ -94,7 +86,10 @@
       <workItem from="1712761010132" duration="11250000" />
       <workItem from="1712852096193" duration="11031000" />
       <workItem from="1712932282657" duration="1398000" />
-      <workItem from="1713008005702" duration="13961000" />
+      <workItem from="1713008005702" duration="16537000" />
+      <workItem from="1713110463480" duration="532000" />
+      <workItem from="1713111009887" duration="11000" />
+      <workItem from="1713111022443" duration="3407000" />
     </task>
     <servers />
   </component>

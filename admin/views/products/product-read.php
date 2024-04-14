@@ -75,7 +75,7 @@ include_once __DIR__. "/../../header.php";
                                         <td>
                                             <a href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=edit&id=<?= $row['product_id'] ?>" class="btn btn-default
                                             btn-icons"><i class="fa fa-edit"></i></a>
-                                            <a onClick="javascript: return confirm('آیا مطمئن هستید؟')" href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=delete&id=<?= $row['category_id'] ?>" class="btn btn-default btn-icons"><i class="fa fa-trash"></i></a>
+                                            <a onClick="javascript: return confirm('آیا مطمئن هستید؟')" href="<?= BASE_URL ?>admin/controllers/product-controllers.php?action=delete&id=<?= $row['product_id'] ?>" class="btn btn-default btn-icons"><i class="fa fa-trash"></i></a>
                                         </td>
 
                                     <?php

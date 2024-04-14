@@ -42,7 +42,7 @@ function addProduct($data = [])
 }
 function deleteProduct($id){
     global $connect;
-    $sql="DELETE FROM `db_store`.`products` WHERE `category_id` =?";
+    $sql="DELETE FROM `db_store`.`products` WHERE `product_id` =?";
     $stmt=$connect->prepare($sql);
     $stmt->bindvalue(1,$id);
     $result = $stmt->execute();
