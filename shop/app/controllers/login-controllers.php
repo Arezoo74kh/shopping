@@ -17,8 +17,9 @@ if ($action == 'login') {
                 return include_once "../views/login/login.php";
             }elseif($redirect['role'] == 2){
                 $_SESSION['loggedUser'] = true;
+                $_SESSION['userId']=$redirect["id"];
                 $_SESSION['username']=$redirect["username"];
-                header("location:../views/user/user.php");
+                header("location:../../../index.php");
                 exit();
             }elseif($redirect['role'] == 1){
                 $_SESSION['loggedAdmin'] = true;

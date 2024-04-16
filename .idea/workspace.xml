@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/admin/header.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/header.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/login-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/login-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/logout-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/logout-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/public/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/shop/public/css/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,7 +84,9 @@
       <workItem from="1713008005702" duration="16537000" />
       <workItem from="1713110463480" duration="532000" />
       <workItem from="1713111009887" duration="11000" />
-      <workItem from="1713111022443" duration="3959000" />
+      <workItem from="1713111022443" duration="4368000" />
+      <workItem from="1713165767537" duration="8042000" />
+      <workItem from="1713259021840" duration="12404000" />
     </task>
     <servers />
   </component>

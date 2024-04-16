@@ -27,7 +27,13 @@ include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
     </div>
     <div id="header-l" class="col-4">
         <div id="icon-user">
-            <a href="<?= BASE_URL ?>shop/app/controllers/login-controllers.php"> <i class="fa-regular fa-user"></i></a>
+            <a href="<?= BASE_URL ?>shop/app/controllers/login-controllers.php"><i class="fa-regular fa-user"></i></a>
+            <?php
+                if(isset($_SESSION['username'])):
+            ?>
+               <?= $_SESSION['username'] ?> عزیز خوش آمدید
+               <a href="<?= BASE_URL ?>shop/app/controllers/logout-controllers.php"" style="font-size: 18px">logout</a>
+            <?php endif;?>
         </div>
         <div id="icon-basket">
             <a href=""><i class="fa fa-basket-shopping"></i></a>
@@ -200,10 +206,8 @@ include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
                             </div>
                             <div class="section2-bottom">
                                 <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular
-                                        fa-eye"></a>
-                                    </button>
+                                    <a href="<?= BASE_URL ?>shop/app/controllers/check-login-controllers.php?product_id=<?= $product['product_id']?>"
+                                       class= "fa-regular fa-plus"></a>
                                 </div>
                                 <div class="section2-bottom-l">
                                     <a href="" class="price1"> <?= $product["price"] ?>   تومان   </a>
@@ -227,7 +231,6 @@ include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
         </div>
     </div>
 </div>
-
 <div id="banner">
     <div id="banner-r">
         <a href=""><img src="shop/public/images/banner1.webp" alt=""></a>
@@ -237,332 +240,332 @@ include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
     </div>
 </div>
 
-<div class="container-new-products">
-    <div style="width: 30%;">
-        <img style="width: 100%" src="shop/public/images/discount.webp" alt="">
-    </div>
-    <div style="width: 70%; margin: auto">
-        <div class="explain">
-            <a href="">< مشاهده بیشتر</a>
-        </div>
-        <div class="new-products">
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">5%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product1.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">خردکن 7 کاره کاخلر</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">2,900,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">3,040,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">3%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product2.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href=""> چای ساز کاخلر مدل KH-7710</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">3,500,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">3,600,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">7%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product3.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">پلوپز دیجیتال کاخلر</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">3,900,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">4,200,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">8%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product4.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">آون توستر کاخلر مدل KH-1110</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">5,800,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">6,300,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">13%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product5.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">ساندویچ ساز کاخلر مدل KH-213</a>
-                                <br>
-                                <a href="" style="font-size: 14px">سه عدد سینی</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">2,960,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">3,400,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">4%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product6.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">ساندویچ ساز کاخلر مدل KH-212</a>
-                                <br>
-                                <a href="" style="font-size: 14px">دو عدد سینی</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">2,500,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">2,600,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">9%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product7.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">اسپرسو ساز 6 کاره کاخلر KH-3320-SB</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">8,200,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">9,000,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">4%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product8.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">اتو بخار کاخلر مدل kh-812</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">2,490,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">2,600,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">3%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product9.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">آبمیوه گیری چند کاره کاخلر مدل KH-1180</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">5,150,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">5,300,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="new-product-category">
-                <div class="new-product">
-                    <div class="new-product-section1">
-                        <div class="section1-top">
-                            <div class="discount">5%</div>
-                        </div>
-                        <div class="new-product-img">
-                            <img src="shop/public/images/new-product10.webp" alt="">
-                        </div>
-                    </div>
-                    <div class="new-product-section2">
-                        <div class="section2">
-                            <div class="section2-title">
-                                <a href="">آبمیوه گیری چند کاره کاخلر مدل kh-1179</a>
-                            </div>
-                            <div class="section2-bottom">
-                                <div class="section2-bottom-r">
-                                    <button>
-                                        <a href="" class="fa-regular fa-eye"></a>
-                                    </button>
-                                </div>
-                                <div class="section2-bottom-l">
-                                    <a href="" class="price1">5,033,000 تومان</a>
-                                    <br>
-                                    <a href=""  class="price2">5,300,000 تومان</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
+<!--<div class="container-new-products">-->
+<!--    <div style="width: 30%;">-->
+<!--        <img style="width: 100%" src="shop/public/images/discount.webp" alt="">-->
+<!--    </div>-->
+<!--    <div style="width: 70%; margin: auto">-->
+<!--        <div class="explain">-->
+<!--            <a href="">< مشاهده بیشتر</a>-->
+<!--        </div>-->
+<!--        <div class="new-products">-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">5%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product1.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">خردکن 7 کاره کاخلر</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">2,900,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">3,040,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">3%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product2.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href=""> چای ساز کاخلر مدل KH-7710</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">3,500,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">3,600,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">7%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product3.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">پلوپز دیجیتال کاخلر</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">3,900,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">4,200,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">8%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product4.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">آون توستر کاخلر مدل KH-1110</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">5,800,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">6,300,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">13%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product5.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">ساندویچ ساز کاخلر مدل KH-213</a>-->
+<!--                                <br>-->
+<!--                                <a href="" style="font-size: 14px">سه عدد سینی</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">2,960,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">3,400,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">4%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product6.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">ساندویچ ساز کاخلر مدل KH-212</a>-->
+<!--                                <br>-->
+<!--                                <a href="" style="font-size: 14px">دو عدد سینی</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">2,500,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">2,600,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">9%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product7.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">اسپرسو ساز 6 کاره کاخلر KH-3320-SB</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">8,200,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">9,000,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">4%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product8.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">اتو بخار کاخلر مدل kh-812</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">2,490,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">2,600,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">3%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product9.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">آبمیوه گیری چند کاره کاخلر مدل KH-1180</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">5,150,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">5,300,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--            <div class="new-product-category">-->
+<!--                <div class="new-product">-->
+<!--                    <div class="new-product-section1">-->
+<!--                        <div class="section1-top">-->
+<!--                            <div class="discount">5%</div>-->
+<!--                        </div>-->
+<!--                        <div class="new-product-img">-->
+<!--                            <img src="shop/public/images/new-product10.webp" alt="">-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                    <div class="new-product-section2">-->
+<!--                        <div class="section2">-->
+<!--                            <div class="section2-title">-->
+<!--                                <a href="">آبمیوه گیری چند کاره کاخلر مدل kh-1179</a>-->
+<!--                            </div>-->
+<!--                            <div class="section2-bottom">-->
+<!--                                <div class="section2-bottom-r">-->
+<!--                                    <button>-->
+<!--                                        <a href="" class="fa-regular fa-eye"></a>-->
+<!--                                    </button>-->
+<!--                                </div>-->
+<!--                                <div class="section2-bottom-l">-->
+<!--                                    <a href="" class="price1">5,033,000 تومان</a>-->
+<!--                                    <br>-->
+<!--                                    <a href=""  class="price2">5,300,000 تومان</a>-->
+<!--                                </div>-->
+<!--                            </div>-->
+<!--                        </div>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
+<!--</div>-->
 
 <div class="section-title">
     <div class="title" >
