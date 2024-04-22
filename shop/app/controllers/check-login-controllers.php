@@ -1,7 +1,6 @@
 <?php
 include_once __DIR__ . "/../models/cart-model.php";
 
-//session_start();
 //print_r($_SESSION);die;
 
     if(!isset($_SESSION['loggedUser']) ||  $_SESSION['loggedUser'] !== true) {
@@ -10,9 +9,10 @@ include_once __DIR__ . "/../models/cart-model.php";
     }else{
         $cart = checkCart($_SESSION['userId']);
         if($cart == null){
-            $create_cart = creatCart($_SESSION['userId']);
+            $user_id = $_SESSION['userId'];
+            $create_cart = creatCart($user_id);
             if($create_cart) {
-            $get_cart_id = getElementById($_SESSION['userId']);
+            $get_cart_id = getElementById($user_id);
             $cart_id = $get_cart_id['cart_id'];
             $product_id = $_GET['product_id'];
             $quantity = 1;
@@ -24,7 +24,7 @@ include_once __DIR__ . "/../models/cart-model.php";
             $get_cart_id = getElementById($_SESSION['userId']);
             $cart_id = $get_cart_id['cart_id'];
             $product_id = $_GET['product_id'];
-            $checkProduct = checkProduct ($product_id);
+            $checkProduct = checkProduct ($product_id,$cart_id);
             if($checkProduct == null){
                 $quantity = 1;
                 $cart_items = createCartItem($cart_id,$product_id,$quantity);

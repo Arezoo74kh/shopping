@@ -2,6 +2,7 @@
 include_once __DIR__ . "/utilities/helpers.php";
 include_once __DIR__ . "/shop/app/controllers/home-category-controllers.php";
 include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
+include_once __DIR__ . "/shop/app/controllers/home-basket-controllers.php";
 ?>
 
 <!DOCTYPE html>
@@ -32,16 +33,37 @@ include_once __DIR__ . "/shop/app/controllers/home-product-controllers.php";
                 if(isset($_SESSION['username'])):
             ?>
                <?= $_SESSION['username'] ?> عزیز خوش آمدید
-               <a href="<?= BASE_URL ?>shop/app/controllers/logout-controllers.php"" style="font-size: 18px">logout</a>
+               <a href="<?= BASE_URL ?>shop/app/controllers/logout-controllers.php" style="font-size: 18px">logout</a>
             <?php endif;?>
         </div>
         <div id="icon-basket">
+            <?php
+            if(isset($_SESSION['userId'])):
+            ?>
+            <a href="<?= BASE_URL ?>shop/app/controllers/basket-controllers.php?action=basket&userId=<?= $_SESSION['userId']?>"><i class="fa fa-basket-shopping"></i></a>
+            <?php
+            else:?>
             <a href=""><i class="fa fa-basket-shopping"></i></a>
+            <?php
+            endif;
+            ?>
         </div>
         <div id="text-basket">
             <div id="text1-basket">سبد خرید</div>
-            <div id="text2-basket"> سبد خرید خالی است</div>
+            <?php
+            global $basket;
+            if($basket):
+            ?>
+            <div id="text2-basket"> سبد خرید <?= $basket['countProduct']?> محصول دارد</div>
+            <?php
+            else:?>
+            <div class="more">
+                <div id="text2-basket"> سبد خرید خالی است</div>
+            </div>
         </div>
+        <?php
+        endif;
+        ?>
     </div>
 </header>
 <nav>

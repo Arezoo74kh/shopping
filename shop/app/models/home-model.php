@@ -47,3 +47,14 @@ function getProductBySearch($key)
     $stmt->execute();
     return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }
+
+function getCountProducts($id)
+{
+    global $connect;
+    $sql = "SELECT c.user_id AS u, SUM(i.quantity) AS countProduct FROM cart_items AS i LEFT JOIN carts AS c ON i.cart_id = c.cart_id WHERE c.user_id =? GROUP BY c.cart_id;";
+    $stmt = $connect->prepare($sql);
+    $stmt->bindValue(1, $id);
+    $stmt->execute();
+    return $stmt->fetch(PDO::FETCH_ASSOC);
+}
+
