@@ -119,3 +119,13 @@ function getQuantity($item_id)
     $stmt->execute();
     return $stmt->fetch(PDO::FETCH_ASSOC);
 }
+
+function getSumPrice($item_id)
+{
+    global $connect;
+    $sql = " SELECT SUM(p.price * i.quantity) AS total_price , SUM(quantity) AS total_quantity FROM cart_items AS i LEFT JOIN products AS p ON i.product_id = p.product_id WHERE i.cart_id = ?";
+    $stmt = $connect->prepare($sql);
+    $stmt->bindValue(1, $item_id);
+    $stmt->execute();
+    return $stmt->fetch(PDO::FETCH_ASSOC);
+}

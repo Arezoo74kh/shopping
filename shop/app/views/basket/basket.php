@@ -20,6 +20,57 @@ include_once __DIR__. "/../../../../header.php";
     </div>
     <!-- /.content-header -->
 
+    <div class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-9" style="margin: auto">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">فاکتور خرید شما</h3>
+
+                            <div class="card-tools">
+                                <div class="input-group input-group-sm" style="width: 500px;">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- /.card-header -->
+                        <div class="table table-striped table-valign-middle mb-0">
+                            <table class="table table-hover mb-0">
+                                <tbody>
+                                <tr class="text-center">
+                                    <th>تعداد محصولات</th>
+                                    <th>جمع کل</th>
+                                    <th>پرداخت</th>
+                                </tr>
+                                <?php
+                                global $factor;
+                                if($factor):
+                                    ?>
+                                    <tr class="text-center factor">
+                                    <td class="total_quantity"><?= $factor["total_quantity"] ?></td>
+                                    <td class="total_allPrice"><?= $factor["total_price"] ?> تومان </td>
+                                    <td class="label label-info">
+                                        <button class="fa fa-credit-card paymentProductBtn"></button>
+                                    </td>
+                                <?php
+                                else:?>
+                                    <td> محصولی در فاکتور شما وجود ندارد.</td>
+                                    </tr>
+                                <?php
+                                endif;
+                                ?>
+                                </tbody>
+                            </table>
+                        </div>
+                        <!-- /.card-body -->
+                    </div>
+                </div>
+            </div>
+            <!-- /.row -->
+        </div>
+        <!-- /.container-fluid -->
+    </div>
+
     <!-- Main content -->
     <div class="content">
         <div class="container-fluid">
@@ -57,7 +108,7 @@ include_once __DIR__. "/../../../../header.php";
                                     <td><img style="width: 90px" src="<?= BASE_URL ?>admin/<?= $product["image"] ?>" alt=""></td>
                                     <td><?= $product["title"] ?></td>
                                     <td><?= $product["price"] ?></td>
-                                    <td class="price-<?=$product['item_id']?>"><?= $product["price"] ?></td>
+                                    <td class="price-<?=$product['item_id']?>"><?= $product["price"] * $product["quantity"]?></td>
                                     <td class="quantity-<?=$product['item_id']?>"><?= $product["quantity"] ?></td>
                                     <td class="label label-success">
 <!--                                        <a href="shop/app/controllers/basket-controllers.php?action=plus-product&itemId="><i class="fa fa-plus" style="padding-right: 10px"></i></a>-->
@@ -108,6 +159,8 @@ include_once __DIR__. "/../../../../footer.php";
                     console.log(response);
                     $(`.product-${itemId} .price-${itemId}`).html(response.total_price);
                     $(`.product-${itemId} .quantity-${itemId}`).html(response.quantity);
+                    $(`.total_quantity`).html(response.factor_total_quantity);
+                    $(`.total_allPrice`).html(response.factor_total_price);
                 },
                 error: function(error) {
                     console.log(error);
@@ -124,8 +177,16 @@ include_once __DIR__. "/../../../../footer.php";
                 data:{ itemId: itemId },
                 success: function(response) {
                     console.log(response);
-                    $(`.product-${itemId} .price-${itemId}`).html(response.total_price);
-                    $(`.product-${itemId} .quantity-${itemId}`).html(response.quantity);
+                    if(response.quantity === 0){
+                        $(`.product-${itemId}`).remove();
+                        $(`.total_quantity`).html(response.factor_total_quantity);
+                        $(`.total_allPrice`).html(response.factor_total_price);
+                    }else{
+                        $(`.product-${itemId} .price-${itemId}`).html(response.total_price);
+                        $(`.product-${itemId} .quantity-${itemId}`).html(response.quantity);
+                        $(`.total_quantity`).html(response.factor_total_quantity);
+                        $(`.total_allPrice`).html(response.factor_total_price);
+                    }
                 },
                 error: function(error) {
                     console.log(error);
@@ -142,6 +203,8 @@ include_once __DIR__. "/../../../../footer.php";
                 data: { itemId: itemId },
                 success: function(response) {
                     $(`.product-${itemId}`).remove();
+                    $(`.total_quantity`).html(response.factor_total_quantity);
+                    $(`.total_allPrice`).html(response.factor_total_price);
                 },
                 error: function(error) {
                     alert(error);
