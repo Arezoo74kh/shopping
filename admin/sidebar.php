@@ -64,6 +64,31 @@
                             </li>
                         </ul>
                     </li>
+                    <li class="nav-item has-treeview">
+                        <a href="#" class="nav-link active">
+                            <i class="nav-icon fa fa-image"></i>
+                            <p>
+                                مدیریت تخفیفات
+                                <i class="right fa fa-angle-left"></i>
+                            </p>
+                        </a>
+                        <ul class="nav nav-treeview">
+                            <li class="nav-item">
+                                <a href="<?= BASE_URL ?>admin/controllers/discount-controllers.php?action=add"
+                                   class="nav-link">
+                                    <i class="fa fa-plus nav-icon"></i>
+                                    <p>اعمال تخفیف جدید</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="<?= BASE_URL ?>admin/controllers/discount-controllers.php?action=all"
+                                   class="nav-link">
+                                    <i class="fa fa-list nav-icon"></i>
+                                    <p>لیست تخفیفات</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
             </nav>
             <!-- /.sidebar-menu -->
         </div>

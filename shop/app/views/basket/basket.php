@@ -26,7 +26,7 @@ include_once __DIR__. "/../../../../header.php";
                 <div class="col-9" style="margin: auto">
                     <div class="card">
                         <div class="card-header">
-                            <h3 class="card-title">فاکتور خرید شما</h3>
+                            <h3 class="card-title">فاکتور خرید شما (قیمت ها به تومان می باشد)</h3>
 
                             <div class="card-tools">
                                 <div class="input-group input-group-sm" style="width: 500px;">
@@ -48,7 +48,7 @@ include_once __DIR__. "/../../../../header.php";
                                     ?>
                                     <tr class="text-center factor">
                                     <td class="total_quantity"><?= $factor["total_quantity"] ?></td>
-                                    <td class="total_allPrice"><?= $factor["total_price"] ?> تومان </td>
+                                    <td class="total_allPrice"><?=  $formattedPrice = number_format($factor["total_price"], 0, '', ''); ?> </td>
                                     <td class="label label-info">
                                         <button class="fa fa-credit-card paymentProductBtn"></button>
                                     </td>
@@ -93,6 +93,7 @@ include_once __DIR__. "/../../../../header.php";
                                     <th>عکس محصول</th>
                                     <th>نام محصول</th>
                                     <th>قیمت واحد</th>
+                                    <th>قیمت با تخفیف</th>
                                     <th>قیمت کل</th>
                                     <th>تعداد محصول</th>
                                     <th>اضافه</th>
@@ -101,14 +102,35 @@ include_once __DIR__. "/../../../../header.php";
                                 </tr>
                                 <?php
                                 global $products;
+                                global $discounts;
+//                                var_dump($discounts);die();
+                                $new_price = [];
+                                if (isset($discounts)) {
+                                    foreach ($discounts as $discount) {
+                                        $new_price[$discount['product_id']] = $discount['discount'];
+                                    }
+                                }
                                 if($products):
-                                foreach($products as $product) :
+                                    foreach($products as $product) :
                                 ?>
                                 <tr class="text-center product-<?=$product['item_id']?>">
                                     <td><img style="width: 90px" src="<?= BASE_URL ?>admin/<?= $product["image"] ?>" alt=""></td>
                                     <td><?= $product["title"] ?></td>
                                     <td><?= $product["price"] ?></td>
-                                    <td class="price-<?=$product['item_id']?>"><?= $product["price"] * $product["quantity"]?></td>
+                                    <?php
+                                    if (isset($new_price[$product['product_id']])):?>
+                                        <td><?= $formattedPrice = number_format($new_price[$product['product_id']], 0, '', ''); ?> </td>
+                                    <?php else:?>
+                                        <td><?= $product["price"] ?></td>
+                                    <?php
+                                    endif;
+                                    if (isset($new_price[$product['product_id']])):?>
+                                        <td class="price-<?=$product['item_id']?>"><?= $new_price[$product['product_id']] * $product["quantity"] ?></td>
+                                    <?php else:?>
+                                        <td class="price-<?=$product['item_id']?>"><?= $product["price"] * $product["quantity"] ?></td>
+                                    <?php
+                                    endif;
+                                    ?>
                                     <td class="quantity-<?=$product['item_id']?>"><?= $product["quantity"] ?></td>
                                     <td class="label label-success">
 <!--                                        <a href="shop/app/controllers/basket-controllers.php?action=plus-product&itemId="><i class="fa fa-plus" style="padding-right: 10px"></i></a>-->

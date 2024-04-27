@@ -6,8 +6,15 @@
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/controllers/product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/product-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/models/product-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/product-model.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/sidebar.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/controllers/basket-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/basket-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/models/cart-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/cart-model.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/models/home-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/home-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/views/basket/basket.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/basket/basket.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -94,6 +101,9 @@
       <workItem from="1713620382370" duration="60000" />
       <workItem from="1713623829629" duration="28569000" />
       <workItem from="1713764981273" duration="6314000" />
+      <workItem from="1713870660539" duration="524000" />
+      <workItem from="1713937923878" duration="20609000" />
+      <workItem from="1714209015370" duration="26002000" />
     </task>
     <servers />
   </component>

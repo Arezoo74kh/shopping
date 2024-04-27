@@ -77,7 +77,17 @@ function getProductsByCartId($cart_id)
 function getProductByCartId($cart_id , $item_id)
 {
     global $connect;
-    $sql = "SELECT DISTINCT p.*, i.* FROM cart_items AS i LEFT JOIN products AS p ON i.product_id = p.product_id WHERE i.cart_id =? AND i.item_id =?";
+    $sql = "SELECT
+    DISTINCT p.*, i.* ,
+    SUM(CASE WHEN d.product_id IS NULL THEN p.price * i.quantity ELSE p.price * (1 - d.discount_percent / 100) * i.quantity END) AS total_price 
+FROM
+    cart_items AS i
+    LEFT JOIN products AS p ON i.product_id = p.product_id
+    LEFT JOIN discounts AS d ON p.product_id = d.product_id
+WHERE
+    i.cart_id =? AND i.item_id =?
+GROUP BY
+    i.cart_id;";
     $stmt = $connect->prepare($sql);
     $stmt->bindValue(1, $cart_id);
     $stmt->bindValue(2, $item_id);
@@ -123,9 +133,27 @@ function getQuantity($item_id)
 function getSumPrice($item_id)
 {
     global $connect;
-    $sql = " SELECT SUM(p.price * i.quantity) AS total_price , SUM(quantity) AS total_quantity FROM cart_items AS i LEFT JOIN products AS p ON i.product_id = p.product_id WHERE i.cart_id = ?";
+    $sql = "SELECT
+        SUM(CASE WHEN d.product_id IS NULL THEN p.price * i.quantity ELSE p.price * (1 - d.discount_percent / 100) * i.quantity END) AS total_price,
+        SUM(i.quantity) AS total_quantity
+    FROM
+        cart_items AS i
+        LEFT JOIN products AS p ON i.product_id = p.product_id
+        LEFT JOIN discounts AS d ON p.product_id = d.product_id
+    WHERE
+        i.cart_id =?
+    GROUP BY
+        i.cart_id;";
     $stmt = $connect->prepare($sql);
     $stmt->bindValue(1, $item_id);
     $stmt->execute();
     return $stmt->fetch(PDO::FETCH_ASSOC);
+}
+function getDiscountProduct()
+{
+    global $connect;
+    $sql = " SELECT p.product_id , d.* , p.price , p.price - ( p.price * d.discount_percent / 100) AS discount FROM `discounts` AS d LEFT JOIN `products` AS p ON d.product_id = p.product_id";
+    $stmt = $connect->prepare($sql);
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }

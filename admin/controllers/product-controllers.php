@@ -30,13 +30,13 @@ if ($action=='add') {
         exit();
     }else{
         $rows = getParentProducts();
-        $_SESSION['parents'] = $rows;
         return include "../views/products/product-add.php";
     }
 }
 
 if ($action == 'all') {
     $rows = getProducts();
+    $discounts = getDiscountProducts();
     return include "../views/products/product-read.php";
 }
 
@@ -75,6 +75,7 @@ if ($action=='delete') {
     $result = deleteProduct($_GET['id']);
     if($result)
     {
+        deleteDiscountByProduct($_GET['id']);
         unlink( "../" . $path);
         header("location:product-controllers.php?action=all");
         exit;

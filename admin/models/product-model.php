@@ -76,3 +76,22 @@ function getProductBySearch($key)
     $stmt->execute();
     return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }
+
+function getDiscountProducts()
+{
+    global $connect;
+    $sql =  "SELECT d.discount_percent AS discount , p.product_id AS product_id FROM `discounts` AS d LEFT JOIN `products` AS p ON d.product_id = p.product_id";
+    $stmt = $connect->prepare($sql);
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}
+
+function deleteDiscountByProduct($product_id)
+{
+    global $connect;
+    $sql="DELETE FROM `db_store`.`discounts` WHERE `product_id` =?";
+    $stmt=$connect->prepare($sql);
+    $stmt->bindvalue(1,$product_id);
+    $result = $stmt->execute();
+    return $result ? true : false;
+}

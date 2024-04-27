@@ -19,10 +19,18 @@ function getCategoryById($id)
     return $stmt->fetch(PDO::FETCH_ASSOC);
 }
 
-function getActiveProducts()
+function getActiveProductsWithoutDiscount()
 {
     global $connect;
-    $sql = " SELECT * FROM `products` WHERE `status` = 1 ";
+    $sql = " SELECT * FROM `products` WHERE `status` = 1 AND product_id NOT IN ( SELECT product_id FROM discounts)";
+    $stmt = $connect->prepare($sql);
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}
+function getActiveProductsWithDiscount()
+{
+    global $connect;
+    $sql = "SELECT p.*, d.* FROM `products` AS p JOIN `discounts` AS d ON p.product_id = d.product_id WHERE d.status = 1 AND p.product_id IN (SELECT product_id FROM discounts WHERE status = 1)";
     $stmt = $connect->prepare($sql);
     $stmt->execute();
     return $stmt->fetchAll(PDO::FETCH_ASSOC);

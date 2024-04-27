@@ -1,6 +1,8 @@
 <?php
 
-$products = getActiveProducts();
+$products = getActiveProductsWithoutDiscount();
+$discounts = getActiveProductsWithDiscount();
+
 
 
 

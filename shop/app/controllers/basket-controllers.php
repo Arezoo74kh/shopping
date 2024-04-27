@@ -9,6 +9,7 @@ if($action == 'basket'){
     if($get_cart_id != null){
         $cart_id = $get_cart_id['cart_id'];
         $products = getProductsByCartId($cart_id);
+        $discounts = getDiscountProduct();
         $factor = getSumPrice($cart_id);
     }
     include_once "../views/basket/basket.php";
@@ -35,8 +36,10 @@ if($action == 'add'){
         $item_id = $_POST['itemId'];
         $products = getProductByCartId($cart_id , $item_id);
         $factor = getSumPrice($cart_id);
-        $item = ["total_price" => ($products['price'] * $products['quantity']) , "quantity" => $products['quantity']
-            , "factor_total_price" => $factor['total_price'] , "factor_total_quantity" => $factor['total_quantity']];
+        $formatted_price = number_format($products['total_price'], 0, '.', ',');
+        $formatted_factor_price = number_format($factor['total_price'], 0, '.', ',');
+        $item = ["total_price" => $formatted_price , "quantity" => $products['quantity']
+            , "factor_total_price" => $formatted_factor_price , "factor_total_quantity" => $factor['total_quantity']];
         print_r(json_encode($item));
         die();
     }
@@ -78,7 +81,10 @@ if($action == 'minus'){
             $item_id = $_POST['itemId'];
             $products = getProductByCartId($cart_id , $item_id);
             $factor = getSumPrice($cart_id);
-            $item = ["total_price" => ($products['price'] * $products['quantity']) , "quantity" => $products['quantity'] , "factor_total_price" => $factor['total_price'] , "factor_total_quantity" => $factor['total_quantity']];
+            $formatted_price = number_format($products['total_price'], 0, '.', ',');
+            $formatted_factor_price = number_format($factor['total_price'], 0, '.', ',');
+            $item = ["total_price" => $formatted_price , "quantity" => $products['quantity']
+                , "factor_total_price" => $formatted_factor_price , "factor_total_quantity" => $factor['total_quantity']];
             print_r(json_encode($item));
             die();
         }
