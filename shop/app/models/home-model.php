@@ -66,3 +66,22 @@ function getCountProducts($id)
     return $stmt->fetch(PDO::FETCH_ASSOC);
 }
 
+function checkDiscountProducts()
+{
+    global $connect;
+    $sql = "SELECT discount_id FROM discounts WHERE expired_at <= CURRENT_DATE ;";
+    $stmt = $connect->prepare($sql);
+    $stmt->execute();
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}
+
+function deleteExpiredDiscount($discount_id)
+{
+    global $connect;
+    $sql = "DELETE FROM `discounts` WHERE `discount_id` = ?";
+    $stmt=$connect->prepare($sql);
+    $stmt->bindvalue(1,$discount_id);
+    $stmt->execute();
+}
+
+

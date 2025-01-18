@@ -40,7 +40,7 @@ include_once __DIR__. "/../../../../header.php";
                                 <tr class="text-center">
                                     <th>تعداد محصولات</th>
                                     <th>جمع کل</th>
-                                    <th>پرداخت</th>
+                                    <th>ثبت سفارش</th>
                                 </tr>
                                 <?php
                                 global $factor;
@@ -50,9 +50,11 @@ include_once __DIR__. "/../../../../header.php";
                                     <td class="total_quantity"><?= $factor["total_quantity"] ?></td>
                                     <td class="total_allPrice"><?=  $formattedPrice = number_format($factor["total_price"], 0, '', ''); ?> </td>
                                     <td class="label label-info">
-                                        <button class="fa fa-credit-card paymentProductBtn"></button>
+                                        <a href="<?= BASE_URL ?>shop/app/controllers/basket-controllers.php?action=submit-orders"><i class="fa fa-credit-card"></i></a>
                                     </td>
                                 <?php
+                                    $_SESSION['total_price'] =  $formattedPrice = number_format($factor["total_price"], 0, '', '');
+                                    $_SESSION['total_quantity'] = $factor["total_quantity"];
                                 else:?>
                                     <td> محصولی در فاکتور شما وجود ندارد.</td>
                                     </tr>
@@ -101,7 +103,6 @@ include_once __DIR__. "/../../../../header.php";
                                     <th>حذف</th>
                                 </tr>
                                 <?php
-                                global $products;
                                 global $discounts;
 //                                var_dump($discounts);die();
                                 $new_price = [];
@@ -110,6 +111,7 @@ include_once __DIR__. "/../../../../header.php";
                                         $new_price[$discount['product_id']] = $discount['discount'];
                                     }
                                 }
+                                global $products;
                                 if($products):
                                     foreach($products as $product) :
                                 ?>

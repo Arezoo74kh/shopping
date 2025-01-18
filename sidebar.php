@@ -15,6 +15,22 @@
                             </p>
                         </a>
                     </li>
+                    <li class="nav-item has-treeview" style="text-align: center">
+                        <a href="<?= BASE_URL ?>shop/app/controllers/basket-controllers.php?action=basket"
+                           class="nav-link active">
+                            <p>
+                                سبد خرید
+                            </p>
+                        </a>
+                    </li>
+                    <li class="nav-item has-treeview" style="text-align: center">
+                        <a href="<?= BASE_URL ?>shop/app/controllers/basket-controllers.php?action=show-orders"
+                           class="nav-link active">
+                            <p>
+                               سفارشات
+                            </p>
+                        </a>
+                    </li>
             </nav>
             <!-- /.sidebar-menu -->
         </div>

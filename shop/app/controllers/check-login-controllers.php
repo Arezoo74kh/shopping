@@ -1,5 +1,5 @@
 <?php
-include_once __DIR__ . "/../models/cart-model.php";
+include_once __DIR__ . "/../models/basket-model.php";
 
 //print_r($_SESSION);die;
 
@@ -10,7 +10,7 @@ include_once __DIR__ . "/../models/cart-model.php";
         $cart = checkCart($_SESSION['userId']);
         if($cart == null){
             $user_id = $_SESSION['userId'];
-            $create_cart = creatCart($user_id);
+            $create_cart = createCart($user_id);
             if($create_cart) {
             $get_cart_id = getElementById($user_id);
             $cart_id = $get_cart_id['cart_id'];

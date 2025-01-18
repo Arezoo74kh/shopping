@@ -55,7 +55,7 @@ include_once __DIR__. "/../../header.php";
                                     <th> درصد تخفیف</th>
                                     <th>انقضای تخفیف</th>
                                     <th>وضعیت نمایش</th>
-                                    <th>ویرایش تخفیف</th>
+                                    <th>حذف/ویرایش </th>
                                 </tr>
                                 <?php
                                 global $discounts;

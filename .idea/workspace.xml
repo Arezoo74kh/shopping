@@ -6,16 +6,18 @@
   <component name="ChangeListManager">
     <list default="true" id="0d2ac7c9-c950-41c8-8e46-0d914bc4f339" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/controllers/product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/controllers/product-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/models/product-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/models/product-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/admin/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/sidebar.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/admin/views/products/product-read.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/products/product-read.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.php" beforeDir="false" afterPath="$PROJECT_DIR$/index.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/admin/views/discount/discount.php" beforeDir="false" afterPath="$PROJECT_DIR$/admin/views/discount/discount.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/controllers/basket-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/basket-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/check-login-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/check-login-controllers.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/home-product-controllers.php" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shop/app/models/cart-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/cart-model.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/controllers/logout-controllers.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/controllers/logout-controllers.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/app/models/cart-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/basket-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/models/home-model.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/models/home-model.php" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/shop/app/views/basket/basket.php" beforeDir="false" afterPath="$PROJECT_DIR$/shop/app/views/basket/basket.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shop/public/css/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/shop/public/css/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sidebar.php" beforeDir="false" afterPath="$PROJECT_DIR$/sidebar.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/utilities/helpers.php" beforeDir="false" afterPath="$PROJECT_DIR$/utilities/helpers.php" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -29,6 +31,7 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="C:\xampp\php\php.exe" />
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -48,6 +51,7 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -103,7 +107,22 @@
       <workItem from="1713764981273" duration="6314000" />
       <workItem from="1713870660539" duration="524000" />
       <workItem from="1713937923878" duration="20609000" />
-      <workItem from="1714209015370" duration="26002000" />
+      <workItem from="1714209015370" duration="26711000" />
+      <workItem from="1714371632652" duration="9534000" />
+      <workItem from="1714394150177" duration="33184000" />
+      <workItem from="1714543852517" duration="9927000" />
+      <workItem from="1714653170966" duration="23471000" />
+      <workItem from="1714910810889" duration="5915000" />
+      <workItem from="1714944046093" duration="2000" />
+      <workItem from="1715697984800" duration="2898000" />
+      <workItem from="1715718354714" duration="15000" />
+      <workItem from="1720025495762" duration="537000" />
+      <workItem from="1720302021196" duration="286000" />
+      <workItem from="1726240550269" duration="624000" />
+      <workItem from="1726623642515" duration="667000" />
+      <workItem from="1728088324811" duration="211000" />
+      <workItem from="1736620512844" duration="10070000" />
+      <workItem from="1736719364782" duration="197000" />
     </task>
     <servers />
   </component>
@@ -126,5 +145,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

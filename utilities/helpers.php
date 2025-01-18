@@ -1,5 +1,5 @@
 <?php
-
+header('Content-Type: text/html; charset=UTF-8');
 const BASE_PATH = __DIR__;
 const BASE_URL = 'http://localhost/shopping/';
 
@@ -76,4 +76,54 @@ function validateImg($image)
     if ($image == 'error-image-upload') return "خطایی در آپلود وجود دارد";
 
     return false;
+}
+
+function validationAddress($data = [])
+{
+    if (!$_POST["state"] != "" || !$_POST["city"] != "" || !$_POST["address_line1"] != "" || !$_POST["address_line2"] != "" || !$_POST["postal_code"] != "" || !$_POST["number"] != "") {
+        return "تمامی فیلدهارا وارد کنید";
+    }
+
+    $state = trim(filter_input(INPUT_POST, 'state', FILTER_SANITIZE_STRING));
+    $city = filter_input(INPUT_POST, 'city', FILTER_SANITIZE_STRING);
+    $address_line1 = filter_input(INPUT_POST, 'address_lin1', FILTER_SANITIZE_STRING);
+    $address_line2 = filter_input(INPUT_POST, 'address_lin2', FILTER_SANITIZE_STRING);
+    $postal_code = filter_input(INPUT_POST, 'postal_code', FILTER_SANITIZE_STRING);
+    $number = filter_input(INPUT_POST, 'number', FILTER_SANITIZE_STRING);
+
+    // Validation rules
+
+    $state_pattern = "/^[\p{Arabic}\p{Latin}\s]+$/";
+    $city_pattern = '/^[\u0600-\u06FF\s]{2,}$/';
+    $address_line1_pattern ='/^[\u0600-\u06FF\d\s,.]{2,}$/';
+    $address_line2_pattern ='/^[\u0600-\u06FF\d\s,.]{2,}$/';
+    $postal_code_pattern = '/^\d{10}$/';
+    $number_pattern = '/^0\d{10}$/';
+
+// Validate form data
+
+//    if (!preg_match($state_pattern, $state)) {
+//        return "استان را به درستی وارد کنید";
+//    }
+//
+//    if (!preg_match($city_pattern, $city)) {
+//        return "شهر را به درستی وارد کنید";
+//    }
+
+//    if (!preg_match($address_line1_pattern, $address_line1)) {
+//        return "سطر اول آدرس را به درستی وارد کنید";
+//    }
+//
+//    if (!preg_match($address_line2_pattern, $address_line2)) {
+//        return "سطر دوم آدرس را به درستی وارد کنید";
+//    }
+
+    if (!preg_match($postal_code_pattern, $postal_code)) {
+        return "کد پستی را به درستی وارد کنید";
+    }
+
+    if (!preg_match($number_pattern, $number)) {
+        return "شماره تماس را به درستی وارد کنید";
+    }
+    return "Validation is true";
 }
